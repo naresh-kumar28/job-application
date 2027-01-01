@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #ccc;
+}
+
+.content{
+    width: 600px;
+    height: 515px;
+    border-radius: 13px;
+    background-color: white;
+    box-shadow: 4px 3px 5px rgba(1, 1, 1, 0.1);
+    padding: 30px 25px;
+}
+
+.content p{
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.content span{
+    font-size: 20px;
+}
+
+form{
+    margin-top: 20px;
+
+}
+
+.form-group{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    column-gap: 20px;
+}
+
+.form_control{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+label{
+    font-size: 15px;
+}
+
+input, select, textarea {
+    padding: 6px 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+input:focus, textarea:focus{
+    outline: 2.3px solid red;
+}
+
+.textarea_control{
+    display: grid;
+    grid-column: 1 / span 2;
+}
+
+.textarea_control textarea{ 
+    width: 100%;
+}
+
+.btn_box{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    
+}
+
+button{
+    padding: 6px 12px;
+    border-radius: 5px;
+    background-color: red;
+    color: white;
+    border: 0;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: darkblue;
+}
